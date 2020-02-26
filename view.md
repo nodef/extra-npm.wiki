@@ -1,6 +1,4 @@
-View registry info about a package.
-<br>
-
+Views registry info about a package.
 
 ## usage
 
