@@ -1,7 +1,5 @@
 Views registry info about a package.
 
-## usage
-
 ```bash
 enpm view esprima
 # get basic info about "esprima"
@@ -39,7 +37,7 @@ enpm view esprima "#dependents"
 ### reference
 
 ```bash
-enpm-view <package> [field]... [options]
+enpm view <package> [field]... [options]
 # package: name of the package
 # field: package field to view
 ## fields in package.json (name, version, dependencies, ...)
