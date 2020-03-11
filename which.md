@@ -1,29 +1,26 @@
 Locates a program or locally installed node module executable.
 
 ```bash
-npm install -g extra-googletts
-enpm-which googletts
-# get path of globally installed "googletts"
-## C:\Users\wolfram77\AppData\Roaming\npm\googletts.CMD
+npm install -g rollup
+enpm which rollup
+# C:\Users\wolfram77\AppData\Roaming\npm\rollup.CMD (where installed)
 
-npm install extra-stillvideo
-enpm-which stillvideo
-# get path of locally installed "stillvideo"
-## C:\Base\Forge\wikipedia-tts\node_modules\.bin\stillvideo.CMD
+npm install rollup
+enpm which rollup
+# C:\Base\Forge\wikipedia-tts\node_modules\.bin\rollup.CMD (local bin)
 
-enpm-which youtubeuploader --silent
-# "youtubeuploader" isn't installed locally or globally
-## -1
+enpm which webpack --silent
+# -1 (not installed)
 ```
-> With [extra-npm] try `enpm which` instead.
+> With [@extra-npm/which] try `enpm-which` instead.
 
 ### reference
 
 ```bash
-enpm-which <command> [options]
+enpm which <command> [options]
 # command: name of program / node module
-# -> path of program / node module
-# -> -1 otherwise (error)
+# --> path of program / node module
+# --> -1 otherwise (error)
 
 # Options:
 # --help: view this help
@@ -35,23 +32,11 @@ $ENPM_SILENT # enable showing only -1 on error (0)
 <br>
 
 
-## similar
+### references
 
-Do you need anything similar?
-- [enpm-validate] can validate package fields.
-- [enpm-rev-parse] can get local package details.
-
-Suggestions are welcome. Please [create an issue].
-
+- [npm-which](https://www.npmjs.com/package/npm-which)
+- [which](https://en.wikipedia.org/wiki/Which_(Unix))
 
 [![nodef](https://i.imgur.com/8rbhhqI.jpg)](https://nodef.github.io)
-> References: [npm-which], [which].
 
-[extra-npm]: https://www.npmjs.com/package/extra-npm
-
-[enpm-validate]: https://www.npmjs.com/package/@extra-npm/validate
-[enpm-rev-parse]: https://www.npmjs.com/package/@extra-npm/rev-parse
-[create an issue]: https://github.com/nodef/extra-npm/issues
-
-[npm-which]: https://www.npmjs.com/package/npm-which
-[which]: https://en.wikipedia.org/wiki/Which_(Unix)
+[@extra-npm/which]: https://www.npmjs.com/package/@extra-npm/which
