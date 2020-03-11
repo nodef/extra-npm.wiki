@@ -1,7 +1,7 @@
 Gets path to npmrc file (project/user/global/builtin).
 
 ```javascript
-npm.npmrc.path(typ, opt);
+npm.npmrc.path(typ, [opt]);
 // typ: path type (project/user/global/builtin)
 // opt: options
 // .projectconfig: path to project npmrc
