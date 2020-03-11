@@ -2,8 +2,10 @@ Lists config from npmrc files.
 
 ```javascript
 npm.npmrc.read([opt]);
-// typ: path type (project/user/global/builtin)
 // opt: options
+// .long:    include overridden configs (false)
+// .project: read project config (false)
+// .global:  read global config (false)
 // .projectconfig: path to project npmrc
 // .userconfig:    path to user npmrc
 // .globalconfig:  path to global npmrc
@@ -12,11 +14,14 @@ npm.npmrc.read([opt]);
 ```javascript
 const npm = require('extra-npm');
 
-npm.npmrc.path('user');
-// path to user npmrc
+npm.npmrc.read();
+// user config
 
-npm.npmrc.path('global');
-// path to global npmrc
+npm.npmrc.read({long: true});
+// user config, including overridden
+
+npm.npmrc.read({global: true});
+// global config
 ```
 <br>
 
