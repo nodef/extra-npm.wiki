@@ -1,8 +1,4 @@
-Locate a program or locally installed node module executable.
-<br>
-
-
-## usage
+Locates a program or locally installed node module executable.
 
 ```bash
 npm install -g extra-googletts
