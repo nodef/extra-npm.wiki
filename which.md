@@ -34,8 +34,8 @@ $ENPM_SILENT # enable showing only -1 on error (0)
 
 ### references
 
-- [npm-which](https://www.npmjs.com/package/npm-which)
-- [which](https://en.wikipedia.org/wiki/Which_(Unix))
+- [npm-which: @timoxley](https://www.npmjs.com/package/npm-which)
+- [which: Wikipedia](https://en.wikipedia.org/wiki/Which_(Unix))
 
 [![nodef](https://i.imgur.com/8rbhhqI.jpg)](https://nodef.github.io)
 
