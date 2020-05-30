@@ -1,0 +1,12 @@
+scope
+date
+publisher
+maintainers
+score
+stars
+versions
+contents
+readme
+dependents
+downloads
+available
