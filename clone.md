@@ -31,7 +31,7 @@ enpm-clone long -r myusername/npmpackage2 --username myusername --password **** 
 # "long@latest" cloned to "npmpackage2"
 # change is pushed back to remote repository
 
-ENPM_CLONE_PREFIX=":+1:"
+NPM_CLONE_PREFIX=":+1:"
 enpm-clone mynpmpackage -a -r myusername/npmpackage3 -u myusername -p **** -d "test all"
 # new repository "npmpackage3" created (using authentication)
 # repository "npmpackage3" cloned to "npmpackage3"
@@ -64,17 +64,17 @@ enpm-clone [options] <package@version>
 # -p, --password: github password
 
 # Environment variables:
-# ENPM_CLONE_PACKAGE: name of package, optionally with version
-# ENPM_CLONE_ALL:     use all versions of package (0/1)
-# ENPM_CLONE_PREFIX:      commit message prefix
-# ENPM_CLONE_MESSAGE:     commit message
-# ENPM_CLONE_TARGET:      target github repository
-# ENPM_CLONE_DESCRIPTION: description for repository
-# ENPM_CLONE_HOMEPAGE:    homepage for repository
-# ENPM_CLONE_KEYWORDS:    keywords for repository
-# ENPM_CLONE_AUTO_INIT:   auto initialize repository (0/1)
-# ENPM_CLONE_GITIGNORE_TEMPLATE: gitignore template for repository
-# ENPM_CLONE_LICENSE_TEMPLATE:   license template for repository
+# NPM_CLONE_PACKAGE: name of package, optionally with version
+# NPM_CLONE_ALL:     use all versions of package (0/1)
+# NPM_CLONE_PREFIX:      commit message prefix
+# NPM_CLONE_MESSAGE:     commit message
+# NPM_CLONE_TARGET:      target github repository
+# NPM_CLONE_DESCRIPTION: description for repository
+# NPM_CLONE_HOMEPAGE:    homepage for repository
+# NPM_CLONE_KEYWORDS:    keywords for repository
+# NPM_CLONE_AUTO_INIT:   auto initialize repository (0/1)
+# NPM_CLONE_GITIGNORE_TEMPLATE: gitignore template for repository
+# NPM_CLONE_LICENSE_TEMPLATE:   license template for repository
 # GITHUB_USERNAME: github username
 # GITHUB_PASSWORD: github password
 ```

@@ -29,7 +29,7 @@ enpm-init --yes -v 0.1.0 -a pp@baking.com -r pp/paper
 
 ```bash
 enpm-init [options]
-# --help:    show this help 
+# --help:    show this help
 # -y, --yes: accept defaults
 # -n, --name:          package name
 # -v, --version:       start version (0.0.0)
@@ -44,16 +44,16 @@ enpm-init [options]
 # -p, --password: github password
 
 # Environment variables:
-# ENPM_INIT_YES: accept defaults (0/1)
-# ENPM_INIT_NAME:         package name
-# ENPM_INIT_VERSION:      start version (0.0.0)
-# ENPM_INIT_DESCRIPTION:  package description
-# ENPM_INIT_MAIN:         main script path (index.js)
-# ENPM_INIT_SCRIPTS_TEST: test script (exit)
-# ENPM_INIT_REPOSITORY: repository path ([https://github.com/]user/repo)
-# ENPM_INIT_KEYWORDS:   comma separated keywords
-# ENPM_INIT_AUTHOR:     author name <email> (url)
-# ENPM_INIT_LICENSE:    license type (mit)
+# NPM_INIT_YES: accept defaults (0/1)
+# NPM_INIT_NAME:         package name
+# NPM_INIT_VERSION:      start version (0.0.0)
+# NPM_INIT_DESCRIPTION:  package description
+# NPM_INIT_MAIN:         main script path (index.js)
+# NPM_INIT_SCRIPTS_TEST: test script (exit)
+# NPM_INIT_REPOSITORY: repository path ([https://github.com/]user/repo)
+# NPM_INIT_KEYWORDS:   comma separated keywords
+# NPM_INIT_AUTHOR:     author name <email> (url)
+# NPM_INIT_LICENSE:    license type (mit)
 # GITHUB_USERNAME: github username
 # GITHUB_PASSWORD: github password
 ```

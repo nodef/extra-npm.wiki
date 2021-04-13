@@ -56,13 +56,13 @@ enpm-view <query>... [options]
 # --fields:    set fields to show (name,version,description,author)
 
 # Environment variables:
-$ENPM_SEARCH_JSON      # enable showing output as JSON (0)
-$ENPM_SEARCH_PARSEABLE # enable showing output as tab separated fields (0)
-$ENPM_SEARCH_LIMIT     # set search results limit (20)
-$ENPM_SEARCH_OFFSET    # set search results offset (0)
-$ENPM_SEARCH_SORTBY    # set field used to sort
-$ENPM_SEARCH_ASCENDING # enable ascending order sorting (0)
-$ENPM_SEARCH_FIELDS    # set fields to show (name,version,description,author)
+$NPM_SEARCH_JSON      # enable showing output as JSON (0)
+$NPM_SEARCH_PARSEABLE # enable showing output as tab separated fields (0)
+$NPM_SEARCH_LIMIT     # set search results limit (20)
+$NPM_SEARCH_OFFSET    # set search results offset (0)
+$NPM_SEARCH_SORTBY    # set field used to sort
+$NPM_SEARCH_ASCENDING # enable ascending order sorting (0)
+$NPM_SEARCH_FIELDS    # set fields to show (name,version,description,author)
 
 # Fields:
 # name, version, dependencies, ... (package.json)

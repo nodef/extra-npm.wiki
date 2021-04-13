@@ -57,7 +57,7 @@ enpm-view <package> [field]... [options]
 # --silent: enable showing only -1 on error (0)
 
 # Environment variables:
-$ENPM_SILENT # enable showing only -1 on error (0)
+$NPM_SILENT # enable showing only -1 on error (0)
 ```
 <br>
 

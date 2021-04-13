@@ -24,12 +24,12 @@ enpm-push
 enpm-push "patch update"
 
 # commit "minor update", publish 7.1.0
-ENPM_PUSH_NO=0
+NPM_PUSH_NO=0
 enpm-push "minor update" -v minor
 
 # commit ":+1: major update", publish 8.0.0
-ENPM_PUSH_NO=0
-ENPM_PUSH_PREFIX=:+1:
+NPM_PUSH_NO=0
+NPM_PUSH_PREFIX=:+1:
 enpm-push "major update" -3
 ```
 > With [extra-npm] try `enpm push` instead.
@@ -52,11 +52,11 @@ $ enpm-push [options] [message]
 # -p, --password: github password
 
 # Environment variables:
-# ENPM_PUSH_NO: no publish to npm (0/1)
-# ENPM_PUSH_VERSION: update which version (patch/minor/major/pre...)
-# ENPM_PUSH_PREFIX:  commit message prefix
-# ENPM_PUSH_MESSAGE: commit message
-# ENPM_PUSH_GITHUB:  update github details (0/1)
+# NPM_PUSH_NO: no publish to npm (0/1)
+# NPM_PUSH_VERSION: update which version (patch/minor/major/pre...)
+# NPM_PUSH_PREFIX:  commit message prefix
+# NPM_PUSH_MESSAGE: commit message
+# NPM_PUSH_GITHUB:  update github details (0/1)
 # GITHUB_USERNAME: github username
 # GITHUB_PASSWORD: github password
 ```
