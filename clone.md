@@ -1,52 +1,15 @@
-**Clone** *NPM* package to *local* or *remote*.
-> Do you want to:
-> - Clone specific version of NPM package?
-> - Clone all versions of NPM package?
-> - Or, Clone entire NPM package to GitHub repository?
+**Clones** *NPM* package to *local* or *remote*.
+- Clones a specific version of NPM package.
+- Clones all versions of NPM package.
+- Clones entire NPM package to GitHub repository?
+
+> Similar: [push], [clone], [init].
+
 <br>
 
 
-## usage
-
 ```bash
-enpm-clone natural
-# "natural@latest" cloned to "natural"
-
-enpm-clone long@3.2
-# "long@3.2.0" cloned to "long@3.2"
-
-enpm-clone long --all
-# "long@1.0.0" cloned to "long@1.0.0"
-# "long@1.0.1" cloned to "long@1.0.1"
-# ... (all versions of long)
-
-enpm-clone long --repository https://github.com/myusername/npmpackage1
-# existing repository "npmpackage1" cloned to "npmpackage1"
-# "long@latest" cloned to "npmpackage1"
-# change is pushed back to remote repository
-
-enpm-clone long -r myusername/npmpackage2 --username myusername --password **** --description "test"
-# new repository "npmpackage2" created (using authentication)
-# repository "npmpackage2" cloned to "npmpackage2"
-# "long@latest" cloned to "npmpackage2"
-# change is pushed back to remote repository
-
-NPM_CLONE_PREFIX=":+1:"
-enpm-clone mynpmpackage -a -r myusername/npmpackage3 -u myusername -p **** -d "test all"
-# new repository "npmpackage3" created (using authentication)
-# repository "npmpackage3" cloned to "npmpackage3"
-# "long@1.0.0" cloned to "npmpackage3"
-# change ":+1: v1.0.0" is pushed back to remote repository
-# "long@1.0.1" cloned to "npmpackage3"
-# change ":+1: v1.0.1" is pushed back to remote repository
-# ... (all versions of long)
-```
-> With [extra-npm] try `enpm clone` instead.
-
-### reference
-
-```bash
-enpm-clone [options] <package@version>
+$ enpm clone [options] <package@version>
 # package@version: name of package, optionally with version
 
 # Options:
@@ -78,11 +41,49 @@ enpm-clone [options] <package@version>
 # GITHUB_USERNAME: github username
 # GITHUB_PASSWORD: github password
 ```
+
+```bash
+$ enpm clone natural
+# "natural@latest" cloned to "natural"
+
+$ enpm clone long@3.2
+# "long@3.2.0" cloned to "long@3.2"
+
+$ enpm clone long --all
+# "long@1.0.0" cloned to "long@1.0.0"
+# "long@1.0.1" cloned to "long@1.0.1"
+# ... (all versions of long)
+
+$ enpm clone long --repository https://github.com/myusername/npmpackage1
+# existing repository "npmpackage1" cloned to "npmpackage1"
+# "long@latest" cloned to "npmpackage1"
+# change is pushed back to remote repository
+
+$ enpm clone long -r myusername/npmpackage2 --username myusername --password **** --description "test"
+# new repository "npmpackage2" created (using authentication)
+# repository "npmpackage2" cloned to "npmpackage2"
+# "long@latest" cloned to "npmpackage2"
+# change is pushed back to remote repository
+
+$ export NPM_CLONE_PREFIX=":+1:"
+$ enpm clone mynpmpackage -a -r myusername/npmpackage3 -u myusername -p **** -d "test all"
+# new repository "npmpackage3" created (using authentication)
+# repository "npmpackage3" cloned to "npmpackage3"
+# "long@1.0.0" cloned to "npmpackage3"
+# change ":+1: v1.0.0" is pushed back to remote repository
+# "long@1.0.1" cloned to "npmpackage3"
+# change ":+1: v1.0.1" is pushed back to remote repository
+# ... (all versions of long)
+```
+
+<br>
 <br>
 
 
-[![nodef](https://i.imgur.com/8rbhhqI.jpg)](https://nodef.github.io)
-> References: [npm pack].
+## Referencess
 
-[extra-npm]: https://www.npmjs.com/package/extra-npm
-[npm pack]: https://docs.npmjs.com/cli/pack.html
+- [npm pack](https://docs.npmjs.com/cli/pack.html)
+
+[push]: https://github.com/nodef/extra-npm/wiki/push
+[clone]: https://github.com/nodef/extra-npm/wiki/clone
+[init]: https://github.com/nodef/extra-npm/wiki/init

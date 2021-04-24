@@ -1,34 +1,14 @@
-**Initialize** Node.js *repository*.
-> Do you want it:
-> - Created on GitHub?
-> - Cloned to local directory?
-> - And, Populated with LICENSE and README.md?
+**Initializes** a Node.js *repository*.
+- Creates on GitHub.
+- Clones to local directory.
+- Populates with LICENSE and README.md.
+
+> Similar: [push], [clone], [init].
+
 <br>
 
-
-## usage
-
 ```bash
-enpm-init --repository
-# initialize package.json in current directory
-
-enpm-init --version 0.1.0 --author "Po Po <pp@baking.com> (https://pp.github.io)" -r
-# initialize with some prespecified options
-
-enpm-init --yes -v 0.1.0 -a pp@baking.com --username pp --password **** -r https://github.com/pp/paper
-# initialize with given options and defaults (include github credentials)
-
-GITHUB_USERNAME=pp
-GITHUB_PASSWORD=****
-enpm-init --yes -v 0.1.0 -a pp@baking.com -r pp/paper
-# initialize with given options and defaults (dont ask)
-```
-> With [extra-npm] try `enpm init` instead.
-
-### reference
-
-```bash
-enpm-init [options]
+$ enpm init [options]
 # --help:    show this help
 # -y, --yes: accept defaults
 # -n, --name:          package name
@@ -57,11 +37,31 @@ enpm-init [options]
 # GITHUB_USERNAME: github username
 # GITHUB_PASSWORD: github password
 ```
+
+```bash
+$ enpm init --repository
+# initialize package.json in current directory
+
+$ enpm init --version 0.1.0 --author "Po Po <pp@baking.com> (https://pp.github.io)" -r
+# initialize with some prespecified options
+
+$ enpm init --yes -v 0.1.0 -a pp@baking.com --username pp --password **** -r https://github.com/pp/paper
+# initialize with given options and defaults (include github credentials)
+
+$ export GITHUB_USERNAME=pp
+$ export GITHUB_PASSWORD=****
+$ enpm init --yes -v 0.1.0 -a pp@baking.com -r pp/paper
+# initialize with given options and defaults (dont ask)
+```
+
+<br>
 <br>
 
 
-[![nodef](https://i.imgur.com/8rbhhqI.jpg)](https://nodef.github.io)
-> References: [npm init].
+## Referencess
 
-[extra-npm]: https://www.npmjs.com/package/extra-npm
-[npm init]: https://docs.npmjs.com/cli/init
+- [npm init](https://docs.npmjs.com/cli/init)
+
+[push]: https://github.com/nodef/extra-npm/wiki/push
+[clone]: https://github.com/nodef/extra-npm/wiki/clone
+[init]: https://github.com/nodef/extra-npm/wiki/init

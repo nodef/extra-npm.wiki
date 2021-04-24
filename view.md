@@ -1,47 +1,11 @@
-View registry info about a package.
+Views registry info about a package.
+
+> Similar: [search], [view], [validate], [rev-parse].
+
 <br>
 
-
-## usage
-
 ```bash
-enpm-view esprima
-# get basic info about "esprima"
-## ...
-
-enpm-view esprima version
-# get latest version of "esprima"
-## 4.0.1
-
-enpm-view esprima author license
-# get author and license of "esprima"
-## author = 'Ariya Hidayat <ariya.hidayat@gmail.com>'
-## license = 'BSD-2-Clause'
-
-enpm-view esprima stars
-# get stars of "esprima"
-## 73
-
-enpm-view esprima contents
-# get contents of "esprima"
-## package.json
-## ChangeLog
-## LICENSE.BSD
-## README.md
-## bin\esparse.js
-## bin\esvalidate.js
-## dist\esprima.js
-
-enpm-view esprima "#dependents"
-# get number of dependents of "esprima"
-## 1379
-```
-> With [extra-npm] try `enpm view` instead.
-
-### reference
-
-```bash
-enpm-view <package> [field]... [options]
+enpm view <package> [field]... [options]
 # package: name of the package
 # field: package field to view
 ## fields in package.json (name, version, dependencies, ...)
@@ -59,25 +23,49 @@ enpm-view <package> [field]... [options]
 # Environment variables:
 $NPM_SILENT # enable showing only -1 on error (0)
 ```
+
+```bash
+enpm view esprima
+# get basic info about "esprima"
+## ...
+
+enpm view esprima version
+# get latest version of "esprima"
+## 4.0.1
+
+enpm view esprima author license
+# get author and license of "esprima"
+## author = 'Ariya Hidayat <ariya.hidayat@gmail.com>'
+## license = 'BSD-2-Clause'
+
+enpm view esprima stars
+# get stars of "esprima"
+## 73
+
+enpm view esprima contents
+# get contents of "esprima"
+## package.json
+## ChangeLog
+## LICENSE.BSD
+## README.md
+## bin\esparse.js
+## bin\esvalidate.js
+## dist\esprima.js
+
+enpm view esprima "#dependents"
+# get number of dependents of "esprima"
+## 1379
+```
+
+<br>
 <br>
 
 
-## similar
+## References
 
-Do you need anything similar?
-- [enpm-search] can search for NPM packages.
-- [enpm-rev-parse] can get local package details.
+- [npm view](https://docs.npmjs.com/cli/view.html)
 
-Suggestions are welcome. Please [create an issue].
-
-
-[![nodef](https://i.imgur.com/8rbhhqI.jpg)](https://nodef.github.io)
-> References: [npm view].
-
-[extra-npm]: https://www.npmjs.com/package/extra-npm
-
-[enpm-search]: https://www.npmjs.com/package/@extra-npm/search
-[enpm-rev-parse]: https://www.npmjs.com/package/@extra-npm/rev-parse
-[create an issue]: https://github.com/nodef/extra-npm/issues
-
-[npm view]: https://docs.npmjs.com/cli/view.html
+[search]: https://github.com/nodef/extra-npm/wiki/search
+[view]: https://github.com/nodef/extra-npm/wiki/view
+[validate]: https://github.com/nodef/extra-npm/wiki/validate
+[rev-parse]: https://github.com/nodef/extra-npm/wiki/rev-parse

@@ -1,8 +1,23 @@
-Locate a program or locally installed node module executable.
+Locates a program or locally installed node module executable.
 
 > Similar: [which], [validate], [rev-parse].
 
 <br>
+
+
+```bash
+enpm which <command> [options]
+# command: name of program / node module
+# -> path of program / node module
+# -> -1 otherwise (error)
+
+# Options:
+# --help:   view this help
+# --silent: enable showing only -1 on error (0)
+
+# Environment variables:
+$NPM_SILENT # enable showing only -1 on error (0)
+```
 
 ```bash
 ## Get path of globally installed "googletts"
@@ -25,34 +40,15 @@ enpm which youtubeuploader --silent
 # -1
 ```
 
-
-
-### reference
-
-```bash
-enpm which <command> [options]
-# command: name of program / node module
-# -> path of program / node module
-# -> -1 otherwise (error)
-
-# Options:
-# --help:   view this help
-# --silent: enable showing only -1 on error (0)
-
-# Environment variables:
-$NPM_SILENT # enable showing only -1 on error (0)
-```
-
 <br>
 <br>
 
 
 ## References
 
-- [npm-which]
-- [which]
+- ["npm-which"](https://www.npmjs.com/package/npm-which)
+- [which](https://en.wikipedia.org/wiki/Which_(Unix))
 
+[which]: https://github.com/nodef/extra-npm/wiki/which
 [validate]: https://github.com/nodef/extra-npm/wiki/validate
 [rev-parse]: https://github.com/nodef/extra-npm/wiki/rev-parse
-[npm-which]: https://www.npmjs.com/package/npm-which
-[which]: https://en.wikipedia.org/wiki/Which_(Unix)

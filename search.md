@@ -1,47 +1,14 @@
-Search for packages.
-> Do you want to:
-- List all search results?
-- List special fields like `#dependents`?
-- Sort packages by `downloads`?
+Searches for packages.
+- Lists all search results.
+- Lists special fields like `#dependents`.
+- Sorts packages by `downloads`.
+
+> Similar: [search], [view], [validate], [rev-parse].
+
 <br>
 
-
-## usage
-
 ```bash
-enpm-search javascript parser
-# search for "javascript parser"
-
-enpm-search +javascript +parser
-# search for keywords "javascript", "parser"
-
-enpm-search =ariya
-# search for maintainer "ariya"
-
-enpm-search parser --sortby downloads
-## search for "parser" with highest downloads last month
-
-enpm-search parser --sortby downloads.day
-## search for "parser" with highest downloads last day
-
-enpm-search parser --sortby "#dependencies"
-## search for "parser" with highest number of dependencies
-
-enpm-search parser --sortby "#dependents" --ascending
-## search for "parser" with lowest number of dependents
-
-enpm-search parser --sortby "#maintainers" --ascending
-## search for "parser" with lowest number of maintainers
-
-enpm-search parser --fields "name,version,#maintainers"
-## search for "parser" showing name, version, and number of maintainers
-```
-> With [extra-npm] try `enpm search` instead.
-
-### reference
-
-```bash
-enpm-view <query>... [options]
+enpm search <query>... [options]
 # query: search query (text / +keyword / =maintainer)
 
 # Options:
@@ -72,25 +39,45 @@ $NPM_SEARCH_FIELDS    # set fields to show (name,version,description,author)
 # score, score.quality, score.popularity, score.maintenance
 # (all fields can be prefixed with "#" to get its length)
 ```
+
+```bash
+enpm search javascript parser
+# search for "javascript parser"
+
+enpm search +javascript +parser
+# search for keywords "javascript", "parser"
+
+enpm search =ariya
+# search for maintainer "ariya"
+
+enpm search parser --sortby downloads
+## search for "parser" with highest downloads last month
+
+enpm search parser --sortby downloads.day
+## search for "parser" with highest downloads last day
+
+enpm search parser --sortby "#dependencies"
+## search for "parser" with highest number of dependencies
+
+enpm search parser --sortby "#dependents" --ascending
+## search for "parser" with lowest number of dependents
+
+enpm search parser --sortby "#maintainers" --ascending
+## search for "parser" with lowest number of maintainers
+
+enpm search parser --fields "name,version,#maintainers"
+## search for "parser" showing name, version, and number of maintainers
+```
+
+<br>
 <br>
 
 
-## similar
+## References
 
-Do you need anything similar?
-- [enpm-validate] can validate package fields.
-- [enpm-rev-parse] can get local package details.
+- [npm search](https://docs.npmjs.com/cli/search.html)
 
-Suggestions are welcome. Please [create an issue].
-
-
-[![nodef](https://i.imgur.com/8rbhhqI.jpg)](https://nodef.github.io)
-> References: [npm search].
-
-[extra-npm]: https://www.npmjs.com/package/extra-npm
-
-[enpm-validate]: https://www.npmjs.com/package/@extra-npm/validate
-[enpm-rev-parse]: https://www.npmjs.com/package/@extra-npm/rev-parse
-[create an issue]: https://github.com/nodef/extra-npm/issues
-
-[npm search]: https://docs.npmjs.com/cli/search.html
+[search]: https://github.com/nodef/extra-npm/wiki/search
+[view]: https://github.com/nodef/extra-npm/wiki/view
+[validate]: https://github.com/nodef/extra-npm/wiki/validate
+[rev-parse]: https://github.com/nodef/extra-npm/wiki/rev-parse
