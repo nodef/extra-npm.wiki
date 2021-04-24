@@ -58,7 +58,7 @@ $ enpm init --yes -v 0.1.0 -a pp@baking.com -r pp/paper
 <br>
 
 
-## Referencess
+## References
 
 - [npm init](https://docs.npmjs.com/cli/init)
 

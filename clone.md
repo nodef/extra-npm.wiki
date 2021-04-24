@@ -80,7 +80,7 @@ $ enpm clone mynpmpackage -a -r myusername/npmpackage3 -u myusername -p **** -d 
 <br>
 
 
-## Referencess
+## References
 
 - [npm pack](https://docs.npmjs.com/cli/pack.html)
 

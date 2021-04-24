@@ -61,7 +61,7 @@ $ enpm push "major update" -3
 <br>
 
 
-## Referencess
+## References
 
 - [npm publish](https://docs.npmjs.com/cli/publish)
 - [git push](https://git-scm.com/docs/git-push)

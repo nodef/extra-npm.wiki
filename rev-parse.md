@@ -34,7 +34,7 @@ $ enpm rev-parse --root-package
 <br>
 
 
-## Referencess
+## References
 
 - ["pkg-dir"](https://www.npmjs.com/package/pkg-dir)
 
