@@ -8,7 +8,7 @@
 <br>
 
 ```bash
-$ enpm init [options]
+enpm init [options]
 # --help:    show this help
 # -y, --yes: accept defaults
 # -n, --name:          package name

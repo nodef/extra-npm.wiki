@@ -8,7 +8,7 @@ Searches for packages.
 <br>
 
 ```bash
-enpm search <query>... [options]
+$ enpm search <query>... [options]
 # query: search query (text / +keyword / =maintainer)
 
 # Options:
@@ -41,31 +41,31 @@ $NPM_SEARCH_FIELDS    # set fields to show (name,version,description,author)
 ```
 
 ```bash
-enpm search javascript parser
+$ enpm search javascript parser
 # search for "javascript parser"
 
-enpm search +javascript +parser
+$ enpm search +javascript +parser
 # search for keywords "javascript", "parser"
 
-enpm search =ariya
+$ enpm search =ariya
 # search for maintainer "ariya"
 
-enpm search parser --sortby downloads
+$ enpm search parser --sortby downloads
 ## search for "parser" with highest downloads last month
 
-enpm search parser --sortby downloads.day
+$ enpm search parser --sortby downloads.day
 ## search for "parser" with highest downloads last day
 
-enpm search parser --sortby "#dependencies"
+$ enpm search parser --sortby "#dependencies"
 ## search for "parser" with highest number of dependencies
 
-enpm search parser --sortby "#dependents" --ascending
+$ enpm search parser --sortby "#dependents" --ascending
 ## search for "parser" with lowest number of dependents
 
-enpm search parser --sortby "#maintainers" --ascending
+$ enpm search parser --sortby "#maintainers" --ascending
 ## search for "parser" with lowest number of maintainers
 
-enpm search parser --fields "name,version,#maintainers"
+$ enpm search parser --fields "name,version,#maintainers"
 ## search for "parser" showing name, version, and number of maintainers
 ```
 

@@ -9,7 +9,7 @@
 
 
 ```bash
-$ enpm clone [options] <package@version>
+enpm clone [options] <package@version>
 # package@version: name of package, optionally with version
 
 # Options:

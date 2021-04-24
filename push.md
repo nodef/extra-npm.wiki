@@ -10,7 +10,7 @@
 <br>
 
 ```bash
-$ enpm push [options] [message]
+enpm push [options] [message]
 # message: commit message (version)
 
 # Options:

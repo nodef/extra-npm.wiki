@@ -23,10 +23,10 @@ $NPM_SILENT # enable showing only -1 on error (0)
 ```
 
 ```bash
-enpm rev-parse --package
+$ enpm rev-parse --package
 # get nearest package path
 
-enpm rev-parse --root-package
+$ enpm rev-parse --root-package
 # get root package path
 ```
 

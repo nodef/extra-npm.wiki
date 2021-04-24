@@ -35,7 +35,7 @@ $ enpm which stillvideo
 
 
 ## "youtubeuploader" isn't installed locally or globally
-enpm which youtubeuploader --silent
+$ enpm which youtubeuploader --silent
 
 # -1
 ```

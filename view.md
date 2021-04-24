@@ -25,24 +25,24 @@ $NPM_SILENT # enable showing only -1 on error (0)
 ```
 
 ```bash
-enpm view esprima
+$ enpm view esprima
 # get basic info about "esprima"
 ## ...
 
-enpm view esprima version
+$ enpm view esprima version
 # get latest version of "esprima"
 ## 4.0.1
 
-enpm view esprima author license
+$ enpm view esprima author license
 # get author and license of "esprima"
 ## author = 'Ariya Hidayat <ariya.hidayat@gmail.com>'
 ## license = 'BSD-2-Clause'
 
-enpm view esprima stars
+$ enpm view esprima stars
 # get stars of "esprima"
 ## 73
 
-enpm view esprima contents
+$ enpm view esprima contents
 # get contents of "esprima"
 ## package.json
 ## ChangeLog
@@ -52,7 +52,7 @@ enpm view esprima contents
 ## bin\esvalidate.js
 ## dist\esprima.js
 
-enpm view esprima "#dependents"
+$ enpm view esprima "#dependents"
 # get number of dependents of "esprima"
 ## 1379
 ```
