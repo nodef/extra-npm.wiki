@@ -1,6 +1,6 @@
 Views registry info about a package.
 
-> Similar: [search], [view], [validate], [rev-parse].
+> Similar: [search], [view].
 
 <br>
 
@@ -67,5 +67,3 @@ $ enpm view esprima "#dependents"
 
 [search]: https://github.com/nodef/extra-npm/wiki/search
 [view]: https://github.com/nodef/extra-npm/wiki/view
-[validate]: https://github.com/nodef/extra-npm/wiki/validate
-[rev-parse]: https://github.com/nodef/extra-npm/wiki/rev-parse

@@ -3,7 +3,7 @@ Searches for packages.
 - Lists special fields like `#dependents`.
 - Sorts packages by `downloads`.
 
-> Similar: [search], [view], [validate], [rev-parse].
+> Similar: [search], [view].
 
 <br>
 
@@ -79,5 +79,3 @@ $ enpm search parser --fields "name,version,#maintainers"
 
 [search]: https://github.com/nodef/extra-npm/wiki/search
 [view]: https://github.com/nodef/extra-npm/wiki/view
-[validate]: https://github.com/nodef/extra-npm/wiki/validate
-[rev-parse]: https://github.com/nodef/extra-npm/wiki/rev-parse
